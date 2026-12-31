@@ -2,8 +2,8 @@
 
 The backend of Jontropati, an equipment rental platform. Owners list equipment, an admin approves it, and customers book it for a period and pay with Stripe.
 
-- **Live API:** _added after deployment_
-- **Live site:** _added after deployment_
+- **Live API:** https://jontropati-server-zeta.vercel.app
+- **Live site:** https://jontropati-client.vercel.app
 - **Client code:** https://github.com/alaminbd7598/jontropati-client
 
 ## Key features
