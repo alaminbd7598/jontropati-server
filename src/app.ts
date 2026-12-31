@@ -12,7 +12,7 @@ import { paymentRoutes, webhookRoute } from "./routes/payments.js";
 import { reviewRoutes } from "./routes/reviews.js";
 import { userRoutes } from "./routes/users.js";
 
-export const app = express();
+const app = express();
 app.disable("x-powered-by");
 app.use(
   cors({
@@ -45,3 +45,5 @@ app.use("/api/v1/jobs", jobRoutes);
 
 app.use(notFound);
 app.use(errorHandler);
+
+export default app;
