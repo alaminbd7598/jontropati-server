@@ -22,7 +22,8 @@ export const reviews = () => db().collection<ReviewDoc>("reviews");
 
 export async function ensureIndexes() {
   await Promise.all([
-    users().createIndex({ email: 1 }, { unique: true }),
+    // Better Auth makes the same index from the client side, so both must use its name.
+    users().createIndex({ email: 1 }, { unique: true, name: "user_email_uidx" }),
     equipment().createIndex({ status: 1, createdAt: -1 }),
     equipment().createIndex({ status: 1, category: 1, price: 1 }),
     equipment().createIndex({ ownerId: 1, createdAt: -1 }),
