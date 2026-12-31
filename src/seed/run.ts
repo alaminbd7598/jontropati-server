@@ -17,7 +17,14 @@ async function ensureUser(
 ): Promise<ObjectId> {
   const email = person.email.toLowerCase();
   const found = await users().findOne({ email });
-  if (found) return found._id;
+  if (found) {
+    // Early demo numbers looked like real ones, so they move to a prefix no operator uses.
+    if (isDemo && person.phone && found.phone?.startsWith("+880 1700-000")) {
+      await users().updateOne({ _id: found._id }, { $set: { phone: person.phone } });
+      await bookings().updateMany({ customerId: found._id, phone: found.phone }, { $set: { phone: person.phone } });
+    }
+    return found._id;
+  }
   const _id = new ObjectId();
   await users().insertOne({
     _id, name: person.name, email, emailVerified: true, image: null, role,

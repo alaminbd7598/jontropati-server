@@ -3,16 +3,16 @@ import type { CATEGORIES, CONDITIONS, EquipmentStatus, RentalType } from "../typ
 const photo = (id: string) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1200&h=900&q=75`;
 
 export const OWNERS = [
-  { key: "padma", name: "Padma Machinery Yard", phone: "+880 1700-000101", address: "Tongi Industrial Area, Gazipur" },
-  { key: "aloghor", name: "Aloghor Studio Rentals", phone: "+880 1700-000102", address: "Mirpur 10, Dhaka" },
-  { key: "krishi", name: "Krishi Sathi Hire", phone: "+880 1700-000103", address: "Shibganj, Bogura" },
+  { key: "padma", name: "Padma Machinery Yard", phone: "+880 1000-000101", address: "Tongi Industrial Area, Gazipur" },
+  { key: "aloghor", name: "Aloghor Studio Rentals", phone: "+880 1000-000102", address: "Mirpur 10, Dhaka" },
+  { key: "krishi", name: "Krishi Sathi Hire", phone: "+880 1000-000103", address: "Shibganj, Bogura" },
 ];
 
 export const CUSTOMERS = [
-  { key: "nusrat", name: "Nusrat Jahan", phone: "+880 1700-000201", address: "Uttara Sector 7, Dhaka" },
-  { key: "rafiq", name: "Rafiq Hasan", phone: "+880 1700-000202", address: "Agrabad, Chattogram" },
-  { key: "tania", name: "Tania Akter", phone: "+880 1700-000203", address: "Zindabazar, Sylhet" },
-  { key: "imran", name: "Imran Kabir", phone: "+880 1700-000204", address: "Shaheb Bazar, Rajshahi" },
+  { key: "nusrat", name: "Nusrat Jahan", phone: "+880 1000-000201", address: "Uttara Sector 7, Dhaka" },
+  { key: "rafiq", name: "Rafiq Hasan", phone: "+880 1000-000202", address: "Agrabad, Chattogram" },
+  { key: "tania", name: "Tania Akter", phone: "+880 1000-000203", address: "Zindabazar, Sylhet" },
+  { key: "imran", name: "Imran Kabir", phone: "+880 1000-000204", address: "Shaheb Bazar, Rajshahi" },
 ];
 
 interface SeedItem {
